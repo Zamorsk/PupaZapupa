@@ -1,0 +1,1 @@
+Sub Lol(): Do: Beep: Loop: End Sub

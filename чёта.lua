@@ -1,0 +1,1 @@
+setmetatable(_G,{__index=function()return"lol"end})print(a.b.c)

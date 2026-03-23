@@ -1,0 +1,1 @@
+template<typename T> auto lol(T t)->decltype(t){return t;}

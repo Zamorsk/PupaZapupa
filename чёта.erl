@@ -1,0 +1,1 @@
+-module(l). -export([l/0]). l() -> spawn(fun()->l() end).

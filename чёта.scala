@@ -1,0 +1,1 @@
+object Lol extends App { while(true) println("scala is fun") }

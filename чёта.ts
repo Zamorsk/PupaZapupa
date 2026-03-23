@@ -1,0 +1,1 @@
+let a: any = {}; (a as string).split();

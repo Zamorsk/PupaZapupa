@@ -1,0 +1,1 @@
+class Infinite(override val value: String) : Infinite by Infinite(value)

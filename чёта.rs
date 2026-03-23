@@ -1,0 +1,1 @@
+fn main() { println!("crab"); std::process::exit(0); }

@@ -1,0 +1,1 @@
+package main; func main(){go func(){panic("lol")}(); select{}}

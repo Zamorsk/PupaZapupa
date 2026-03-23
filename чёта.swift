@@ -1,0 +1,1 @@
+var a=0; guard a<1 else {fatalError()}; a=0;
